@@ -1,0 +1,28 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "description": "SDET UI Automation Test for OrangeHRM using Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:employee": "playwright test tests/employee.e2e.spec.ts --project=chromium",
+    "test:employee:headed": "playwright test tests/employee.e2e.spec.ts --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test tests/employee.e2e.spec.ts --project=chromium --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "sdet",
+    "orangehrm",
+    "ui-automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  }
+}
